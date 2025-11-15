@@ -1,0 +1,270 @@
+/* ============================================================
+   SMARTMAIL BASE STYLES
+
+/* ============================================================
+   Global dark theme, typography, and layout resets
+   ============================================================ */
+
+/* 🧭 Color Palette */
+
+@import './blog.css';
+/* Import blog styles */
+
+:root {
+  --bg-color: #0f1117;
+  --card-color: #1a1d29;
+  --border-color: #2a2e3e;
+  --text-color: #e0e0e0;
+  --muted-color: #9ca3af;
+  --primary: #00ffaa;
+  --secondary: #4f9cff;
+  --danger: #ff4d4d;
+  --success: #3fff9e;
+  --shadow: rgba(0, 0, 0, 0.4);
+}
+
+/* Reset + Smooth visuals */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Placeholders remain readable but subdued */
+input::placeholder,
+textarea::placeholder {
+  color: #666;
+}
+
+/* Disabled/read-only maintain readable contrast */
+input:disabled,
+textarea:disabled,
+select:disabled,
+input[readonly],
+textarea[readonly] {
+  color: #333;
+  -webkit-text-fill-color: #333;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  color: var(--secondary);
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--primary);
+  color: #000;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  transition: background 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--success);
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background-color: var(--primary);
+  color: #000;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+p {
+  color: var(--muted-color);
+}
+
+/* Containers */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Cards */
+.card {
+  background: var(--card-color);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 0 10px var(--shadow);
+}
+
+/* Responsive Text */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+  .btn-primary,
+  .btn-secondary {
+    padding: 0.5rem 1rem;
+  }
+}
+
+
+/* ============================================================
+   SMARTMAIL BASE STYLES
+   Global dark theme, typography, and layout resets
+   ============================================================ */
+
+/* 🧭 Color Palette */
+:root {
+  --bg-color: #0f1117;
+  --card-color: #1a1d29;
+  --border-color: #2a2e3e;
+  --text-color: #e0e0e0;
+  --muted-color: #9ca3af;
+  --primary: #00ffaa;
+  --secondary: #4f9cff;
+  --danger: #ff4d4d;
+  --success: #3fff9e;
+  --shadow: rgba(0, 0, 0, 0.4);
+}
+
+/* Reset + Smooth visuals */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Placeholders remain readable but subdued */
+input::placeholder,
+textarea::placeholder {
+  color: #666;
+}
+
+/* Disabled/read-only maintain readable contrast */
+input:disabled,
+textarea:disabled,
+select:disabled,
+input[readonly],
+textarea[readonly] {
+  color: #333;
+  -webkit-text-fill-color: #333;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  color: var(--secondary);
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--primary);
+  color: #000;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  transition: background 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--success);
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background-color: var(--primary);
+  color: #000;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+p {
+  color: var(--muted-color);
+}
+
+/* Containers */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Cards */
+.card {
+  background: var(--card-color);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 0 10px var(--shadow);
+}
+
+/* Responsive Text */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+  .btn-primary,
+  .btn-secondary {
+    padding: 0.5rem 1rem;
+  }
+}

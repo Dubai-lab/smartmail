@@ -1,0 +1,56 @@
+/* ===============================
+   SmartMail Export HTML Modal
+   =============================== */
+.export-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.export-content {
+  background: var(--bg-panel, #16181d);
+  color: var(--text-primary, #fff);
+  border: 1px solid var(--border-color, #23252b);
+  border-radius: 10px;
+  width: 80%;
+  max-width: 800px;
+  padding: 2rem;
+  box-shadow: 0 0 20px rgba(0, 245, 160, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.export-content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: var(--accent, #00f5a0);
+}
+
+.hint {
+  color: var(--text-secondary, #a0a0a0);
+  font-size: 0.9rem;
+}
+
+.code-box {
+  width: 100%;
+  height: 300px;
+  border: 1px solid var(--border-color, #23252b);
+  border-radius: 8px;
+  background: #101216;
+  color: var(--text-primary, #fff);
+  padding: 1rem;
+  font-family: monospace;
+  resize: none;
+  overflow-y: auto;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}

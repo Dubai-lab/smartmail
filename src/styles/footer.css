@@ -1,0 +1,12 @@
+.footer {
+  margin-top: 2.5rem;
+  border-top: 1px solid var(--border-color);
+  background: #0c0e14;
+}
+.footer-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1rem 0;
+}
+.footer-links { display: flex; gap: 1rem; }
+.footer a { color: var(--muted-color); }
+.footer a:hover { color: var(--primary); }

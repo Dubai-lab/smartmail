@@ -1,0 +1,144 @@
+/* Scoped styles for admin blog pages (list, create, edit) */
+
+/* Container spacing */
+.blog-admin-container {
+  padding: 24px;
+}
+
+/* Head section */
+.blog-admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+/* Table styles */
+.admin-blog-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #111827; /* gray-900 */
+  border: 1px solid #374151; /* gray-700 */
+  border-radius: 12px;
+  overflow: hidden;
+}
+.admin-blog-table thead tr {
+  background: #1f2937; /* gray-800 */
+}
+.admin-blog-table th,
+.admin-blog-table td {
+  text-align: left;
+  padding: 14px 16px;
+  border-bottom: 1px solid #374151; /* gray-700 */
+  color: #e5e7eb; /* gray-200 */
+}
+.admin-blog-table tbody tr:hover {
+  background: #111827; /* gray-900 */
+}
+.admin-blog-table tbody tr:nth-child(odd) {
+  background: #0b1220; /* dark alt */
+}
+
+/* Status badges */
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  border: 1px solid transparent;
+}
+.status-published { background: #065f46; color: #d1fae5; border-color: #059669; }
+.status-draft { background: #4b5563; color: #f3f4f6; border-color: #6b7280; }
+.status-archived { background: #7c2d12; color: #ffedd5; border-color: #ea580c; }
+
+/* Actions */
+.admin-actions {
+  display: flex;
+  gap: 8px;
+}
+.btn-edit,
+.btn-publish,
+.btn-delete {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  text-decoration: none;
+}
+.btn-edit { background: #1d4ed8; color: white; }
+.btn-edit:hover { background: #1e40af; }
+.btn-publish { background: #065f46; color: #d1fae5; }
+.btn-publish:hover { background: #047857; }
+.btn-delete { background: #7c2d12; color: #ffedd5; }
+.btn-delete:hover { background: #9a3412; }
+
+/* Form wrapper shared by create/edit */
+.blog-admin-form {
+  max-width: 1200px;
+}
+.section-card {
+  background: #111827; /* gray-900 */
+  border: 1px solid #374151; /* gray-700 */
+  border-radius: 12px;
+  padding: 16px;
+}
+.section-title {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #9ca3af; /* gray-400 */
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  margin-bottom: 8px;
+}
+.input,
+.textarea,
+.select {
+  width: 100%;
+  background: #1f2937; /* gray-800 */
+  color: #e5e7eb; /* gray-200 */
+  border: 1px solid #374151; /* gray-700 */
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.textarea { resize: vertical; }
+
+/* Grid helpers */
+.grid {
+  display: grid;
+  gap: 16px;
+}
+.grid-2 {
+  grid-template-columns: 1fr 1fr;
+}
+.grid-3 {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+@media (max-width: 1024px) {
+  .grid-2, .grid-3 { grid-template-columns: 1fr; }
+}
+
+/* Buttons row */
+.form-actions {
+  display: flex;
+  gap: 12px;
+}
+.btn-secondary {
+  border: 1px solid #4b5563;
+  color: #e5e7eb;
+  background: transparent;
+}
+.btn-secondary:hover { background: #1f2937; }
+.btn-primary {
+  background: #2563eb;
+  color: white;
+}
+.btn-primary:hover { background: #1d4ed8; }

@@ -1,0 +1,47 @@
+/* ===============================
+   SmartMail Email Preview Modal
+   =============================== */
+
+.preview-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.preview-content {
+  background: var(--bg-panel, #16181d);
+  color: #fff;
+  border: 1px solid #23252b;
+  border-radius: 10px;
+  width: 85%;
+  max-width: 900px;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 245, 160, 0.2);
+}
+
+.preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: #1b1f26;
+  border-bottom: 1px solid #2b2e35;
+}
+
+.preview-header h3 {
+  color: var(--accent, #00f5a0);
+}
+
+.preview-frame {
+  flex: 1;
+  border: none;
+  background: #fff;
+  border-radius: 0 0 10px 10px;
+}

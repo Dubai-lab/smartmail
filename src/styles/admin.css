@@ -1,0 +1,554 @@
+.admin-layout {
+  display: flex;
+  height: 100vh;
+  background: #0f1115;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+}
+
+.admin-sidebar {
+  width: 240px;
+  background: #16181d;
+  border-right: 1px solid #22252b;
+  transition: left 0.3s ease;
+}
+
+.admin-sidebar.open {
+  left: 0;
+}
+
+.admin-logo {
+  padding: 1.5rem;
+  text-align: center;
+  font-weight: bold;
+  color: #00f5a0;
+  border-bottom: 1px solid #22252b;
+}
+
+.admin-nav a {
+  display: flex;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  color: #a9abb2;
+  text-decoration: none;
+  border-left: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.admin-nav a:hover,
+.admin-nav a.active {
+  color: #00f5a0;
+  background: #1b1d22;
+  border-left: 3px solid #00f5a0;
+}
+
+.admin-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-header-bar {
+  background: #16181d;
+  border-bottom: 1px solid #22252b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.admin-role-badge {
+  background: #00f5a0;
+  color: #000;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.admin-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  margin-left: 0.8rem;
+}
+
+.admin-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.admin-stat-card {
+  background: #1b1d22;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #22252b;
+}
+
+.admin-stat-card h3 {
+  color: #a9abb2;
+  margin-bottom: 0.5rem;
+}
+
+.admin-stat-card p {
+  font-size: 1.8rem;
+  color: #00f5a0;
+  font-weight: bold;
+}
+
+.admin-charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.chart-card {
+  background: #1b1d22;
+  border-radius: 12px;
+  padding: 2rem;
+  border: 1px solid #22252b;
+  text-align: center;
+  color: #a9abb2;
+}
+
+/* ----------- MANAGE PLANS PAGE ----------- */
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.plan-card {
+  background: #16181d;
+  border: 1px solid #22252b;
+  border-radius: 12px;
+  padding: 1.5rem;
+  color: #e5e7eb;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.plan-card:hover {
+  border-color: #00f5a0;
+  transform: translateY(-3px);
+}
+
+.plan-card h3 {
+  color: #00f5a0;
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.plan-type {
+  font-size: 0.85rem;
+  color: #999;
+  margin-bottom: 1rem;
+}
+
+.plan-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.plan-card li {
+  font-size: 0.9rem;
+  margin: 0.2rem 0;
+}
+
+.plan-price {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #00f5a0;
+  margin-bottom: 1rem;
+}
+
+.plan-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-outline.danger {
+  border-color: #ff4b4b;
+  color: #ff4b4b;
+}
+
+.btn-outline.danger:hover {
+  background: #ff4b4b;
+  color: #000;
+}
+
+/* Modal Styling */
+.modal.wide {
+  width: 480px;
+}
+
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: #16181d;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.form-row label {
+  display: flex;
+  flex-direction: column;
+  color: #a9abb2;
+  font-size: 0.9rem;
+}
+
+.form-row input,
+.form-row select {
+  background: #0f1115;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #fff;
+  padding: 0.7rem;
+  margin-top: 0.3rem;
+  width: 100%;
+  -webkit-text-fill-color: #fff;
+}
+
+.form-row select {
+  cursor: pointer;
+}
+
+.form-row input:focus,
+.form-row select:focus {
+  outline: none;
+  border-color: #00f5a0;
+}
+
+
+/* ---------- MANAGE USERS TABLE ---------- */
+.search-input {
+  background: #1b1d22;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  color: #fff;
+  outline: none;
+  width: 240px;
+}
+
+.search-input::placeholder {
+  color: #777;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #16181d;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #22252b;
+}
+
+.admin-table th {
+  background: #1b1d22;
+  color: #a9abb2;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.admin-table td {
+  color: #e5e7eb;
+}
+
+.actions-cell {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+/* Status Badges */
+.status-badge {
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.status-badge.active {
+  background: #00f5a0;
+  color: #000;
+}
+
+.status-badge.suspended {
+  background: #f87171;
+  color: #fff;
+}
+
+/* ----------- SYSTEM LOGS PAGE ----------- */
+.log-tabs {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.tab-btn {
+  background: #1b1d22;
+  border: 1px solid #22252b;
+  color: #a9abb2;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+
+.tab-btn:hover {
+  border-color: #00f5a0;
+  color: #00f5a0;
+}
+
+.tab-btn.active {
+  background: #00f5a0;
+  color: #000;
+  border-color: #00f5a0;
+}
+
+/* Logs table */
+.logs-table {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 1.2rem;
+}
+
+.log-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #16181d;
+  border: 1px solid #22252b;
+  border-radius: 10px;
+  padding: 1rem;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.log-row:hover {
+  border-color: #00f5a0;
+  background: #1b1d22;
+}
+
+.log-type {
+  font-weight: 600;
+  color: #00f5a0;
+  min-width: 70px;
+}
+
+.log-info {
+  flex: 1;
+  padding: 0 1rem;
+}
+
+.log-action {
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+.log-details {
+  font-size: 0.85rem;
+  color: #a9abb2;
+  margin-top: 0.2rem;
+}
+
+.log-meta {
+  text-align: right;
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.log-detail-box {
+  background: #0f1115;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #22252b;
+  color: #d1d5db;
+  margin-top: 0.5rem;
+}
+
+/* ----------- ADMIN SETTINGS PAGE ----------- */
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  background: #16181d;
+  border: 1px solid #22252b;
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.settings-group h3 {
+  color: #00f5a0;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.settings-group label {
+  display: flex;
+  flex-direction: column;
+  color: #a9abb2;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.settings-group input[type='text'],
+.settings-group input[type='email'],
+.settings-group input[type='number'],
+.settings-group textarea {
+  background: #0f1115;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #fff;
+  padding: 0.7rem;
+  margin-top: 0.3rem;
+  width: 100%;
+  resize: none;
+  -webkit-text-fill-color: #fff;
+}
+
+.toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
+  color: #e5e7eb;
+}
+
+.toggle-label input {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+/* ----------- ADMIN DASHBOARD OVERVIEW ----------- */
+
+.stats-grid.large {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.stat-card.admin {
+  background: linear-gradient(135deg, #16181d, #1f2228);
+  border: 1px solid #2b2f35;
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  color: #e5e7eb;
+  transition: all 0.2s ease;
+}
+
+.stat-card.admin h3 {
+  color: #a9abb2;
+  font-size: 0.9rem;
+  margin-bottom: 0.6rem;
+  text-transform: uppercase;
+}
+
+.stat-card.admin p {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #00f5a0;
+}
+
+.stat-card.admin:hover {
+  border-color: #00f5a0;
+  transform: translateY(-3px);
+}
+
+/* --------- Activity Section --------- */
+
+.admin-activity {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.chart-card,
+.logs-card {
+  background: #16181d;
+  border: 1px solid #22252b;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.chart-card h3,
+.logs-card h3 {
+  color: #00f5a0;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.chart-placeholder {
+  height: 240px;
+  background: #0f1115;
+  border: 1px dashed #333;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+  font-size: 0.9rem;
+}
+
+/* Recent Logs List */
+.logs-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.logs-card li {
+  background: #0f1115;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.6rem;
+  border: 1px solid #22252b;
+  color: #d1d5db;
+}
+
+.logs-card li strong {
+  color: #00f5a0;
+}
+
+.logs-card li small {
+  display: block;
+  font-size: 0.75rem;
+  color: #777;
+  margin-top: 0.3rem;
+}
